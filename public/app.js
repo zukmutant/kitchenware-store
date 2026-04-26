@@ -605,7 +605,7 @@ function renderProfilePage() {
       <div class="profile-layout profile-layout-login">
         <section class="profile-card">
           <p class="section-kicker">Profile</p>
-          <h1>Мои заказы</h1>
+          <h1>Вход в профиль</h1>
           <p class="profile-copy">Подключитесь по email и паролю, которые использовали при создании аккаунта.</p>
           <form class="profile-form" id="profileForm">
             <label>
