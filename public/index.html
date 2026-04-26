@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hearthline Kitchenware</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand" aria-label="Lazutkin's">
+        <span class="brand-mark">L</span>
+        <span>Lazutkin's</span>
+      </div>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#journal">Care Guides</a>
+      </nav>
+      <div class="header-actions">
+        <a class="profile-button" href="/profile" data-route="/profile" aria-label="Open profile">
+          <span class="profile-icon" aria-hidden="true"></span>
+        </a>
+        <button class="cart-button" type="button" aria-label="Open cart">
+          <span class="cart-icon" aria-hidden="true"></span>
+          <span id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside class="cart-panel" id="cartPanel" aria-labelledby="cartTitle" aria-hidden="true">
+      <div class="cart-panel-header">
+        <div>
+          <p class="section-kicker">Cart</p>
+          <h2 id="cartTitle">Your order</h2>
+        </div>
+        <button class="icon-button" id="closeCart" type="button" aria-label="Close cart">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-summary">
+        <div>
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">$0</strong>
+        </div>
+        <button class="checkout-button" type="button">Начать оплату</button>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">Cookware, prep tools, and tabletop essentials</p>
+          <h1 id="heroTitle">Kitchenware made for everyday rituals.</h1>
+          <p class="hero-text">
+            Shop durable, good-looking pieces selected for home cooks who want tools that work hard and look calm on the counter.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#shop">Shop best sellers</a>
+            <a class="secondary-action" href="#collections">Browse collections</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-label="Minimal table setting with plate, cutlery, glass, and greenery">
+          <img src="/assets/hero-table-setting.jpg" alt="Minimal table setting with plate, cutlery, glass, and greenery">
+        </div>
+      </section>
+
+      <section class="toolbar" id="shop" aria-label="Store filters">
+        <div>
+          <p class="section-kicker">Best sellers</p>
+          <h2>Ready for the first shelf</h2>
+        </div>
+        <div class="filter-group" role="group" aria-label="Filter products">
+          <button class="filter active" type="button" data-filter="All">All</button>
+          <button class="filter" type="button" data-filter="Cookware">Cookware</button>
+          <button class="filter" type="button" data-filter="Prep">Prep</button>
+          <button class="filter" type="button" data-filter="Tabletop">Tabletop</button>
+        </div>
+      </section>
+
+      <section class="product-grid" id="productGrid" aria-live="polite"></section>
+
+      <section class="collections" id="collections">
+        <div>
+          <p class="section-kicker">Collections</p>
+          <h2>Build the kitchen in layers.</h2>
+        </div>
+        <div class="collection-list">
+          <article>
+            <span>01</span>
+            <h3>Weeknight Core</h3>
+            <p>Reliable pans, boards, and utensils for dinner without ceremony.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Host Table</h3>
+            <p>Serveware and linens that make a casual table feel composed.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Care & Storage</h3>
+            <p>Simple maintenance tools to keep favorite pieces in rotation.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

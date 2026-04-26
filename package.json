@@ -1,0 +1,17 @@
+{
+  "name": "hearthline-kitchenware",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A step-by-step full-stack kitchenware store scaffold.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "kitchenware",
+    "store",
+    "full-stack"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}

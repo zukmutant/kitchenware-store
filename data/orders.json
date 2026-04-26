@@ -1,0 +1,132 @@
+[
+  {
+    "id": "LAZ-859939",
+    "status": "paid",
+    "createdAt": "2026-04-26T09:31:23.097Z",
+    "updatedAt": "2026-04-26T09:31:23.097Z",
+    "customer": {
+      "mode": "guest",
+      "firstName": "Aleksandr",
+      "lastName": "Lazutkin",
+      "email": "lazutkin@gmail.com",
+      "passwordHash": "",
+      "shipping": {
+        "country": "LT",
+        "street": "Babinių Sodų 10-oji",
+        "house": "45",
+        "apartment": "",
+        "postalAddress": "LT-08428"
+      }
+    },
+    "payment": {
+      "method": "wallet",
+      "status": "paid",
+      "mock": true
+    },
+    "items": [
+      {
+        "slug": "maple-prep-board",
+        "name": "Maple Prep Board",
+        "category": "Prep",
+        "price": 42,
+        "quantity": 1,
+        "lineTotal": 42,
+        "image": "/assets/maple-prep-board.jpg"
+      }
+    ],
+    "totals": {
+      "subtotal": 42,
+      "shipping": 0,
+      "total": 42,
+      "currency": "EUR"
+    },
+    "notes": [],
+    "messages": []
+  },
+  {
+    "id": "LAZ-921946",
+    "status": "paid",
+    "createdAt": "2026-04-26T09:00:21.359Z",
+    "updatedAt": "2026-04-26T09:00:21.359Z",
+    "customer": {
+      "mode": "guest",
+      "firstName": "Aleksandr",
+      "lastName": "Lazutkin",
+      "email": "lazutkin@gmail.com",
+      "shipping": {
+        "country": "LT",
+        "street": "Babinių Sodų 10-oji",
+        "house": "45",
+        "apartment": "",
+        "postalAddress": "LT-08428"
+      }
+    },
+    "payment": {
+      "method": "wallet",
+      "status": "paid",
+      "mock": true
+    },
+    "items": [
+      {
+        "slug": "enameled-sauce-pot",
+        "name": "Enameled Sauce Pot",
+        "category": "Cookware",
+        "price": 68,
+        "quantity": 1,
+        "lineTotal": 68,
+        "image": "/assets/enameled-sauce-pot.jpg"
+      }
+    ],
+    "totals": {
+      "subtotal": 68,
+      "shipping": 0,
+      "total": 68,
+      "currency": "EUR"
+    },
+    "notes": [],
+    "messages": []
+  },
+  {
+    "id": "LAZ-410605",
+    "status": "processing",
+    "createdAt": "2026-04-26T08:57:31.251Z",
+    "updatedAt": "2026-04-26T09:00:49.630Z",
+    "customer": {
+      "mode": "guest",
+      "firstName": "Aleksandr",
+      "lastName": "Lazutkin",
+      "email": "lazutkin@gmail.com",
+      "shipping": {
+        "country": "LT",
+        "street": "Gelvonu",
+        "house": "11",
+        "apartment": "62",
+        "postalAddress": "0878"
+      }
+    },
+    "payment": {
+      "method": "wallet",
+      "status": "paid",
+      "mock": true
+    },
+    "items": [
+      {
+        "slug": "maple-prep-board",
+        "name": "Maple Prep Board",
+        "category": "Prep",
+        "price": 42,
+        "quantity": 1,
+        "lineTotal": 42,
+        "image": "/assets/maple-prep-board.jpg"
+      }
+    ],
+    "totals": {
+      "subtotal": 42,
+      "shipping": 0,
+      "total": 42,
+      "currency": "EUR"
+    },
+    "notes": [],
+    "messages": []
+  }
+]

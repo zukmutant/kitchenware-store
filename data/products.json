@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "carbon-steel-everyday-pan",
+    "name": "Carbon Steel Everyday Pan",
+    "category": "Cookware",
+    "price": 86,
+    "status": "available",
+    "color": "#4f6f64",
+    "accent": "#d9a95f",
+    "image": "/assets/carbon-steel-everyday-pan.jpg",
+    "description": "A responsive carbon steel pan with a smooth cooking surface for searing vegetables, eggs, and weeknight proteins.",
+    "details": ["Pre-seasoned surface", "Oven safe", "Balanced handle"]
+  },
+  {
+    "slug": "maple-prep-board",
+    "name": "Maple Prep Board",
+    "category": "Prep",
+    "price": 42,
+    "status": "available",
+    "color": "#b9824d",
+    "accent": "#f0d2a6",
+    "image": "/assets/maple-prep-board.jpg",
+    "description": "A sturdy maple board sized for daily chopping, slicing, and serving without taking over the counter.",
+    "details": ["Reversible build", "Juice groove", "Food-safe oil finish"]
+  },
+  {
+    "slug": "nested-stoneware-bowls",
+    "name": "Nested Stoneware Bowls",
+    "category": "Tabletop",
+    "price": 58,
+    "status": "available",
+    "color": "#6d8092",
+    "accent": "#e7e0d2",
+    "image": "/assets/nested-stoneware-bowls.jpg",
+    "description": "Three stoneware bowls for prep, serving, and leftovers, with soft color variation in each glaze.",
+    "details": ["Set of three", "Dishwasher safe", "Microwave safe"]
+  },
+  {
+    "slug": "walnut-handle-knife",
+    "name": "Walnut Handle Knife",
+    "category": "Prep",
+    "price": 74,
+    "status": "available",
+    "color": "#2f3437",
+    "accent": "#9f7653",
+    "image": "/assets/walnut-handle-knife.jpg",
+    "description": "A compact prep knife with a warm walnut handle and a sharp profile for quick kitchen tasks.",
+    "details": ["Full tang", "Fine edge", "Hand wash recommended"]
+  },
+  {
+    "slug": "enameled-sauce-pot",
+    "name": "Enameled Sauce Pot",
+    "category": "Cookware",
+    "price": 68,
+    "status": "available",
+    "color": "#8b3f36",
+    "accent": "#f4c56f",
+    "image": "/assets/enameled-sauce-pot.jpg",
+    "description": "A small enameled pot for sauces, grains, and reheating with steady heat and easy cleanup.",
+    "details": ["Non-reactive enamel", "Pour spout", "Induction compatible"]
+  },
+  {
+    "slug": "linen-table-set",
+    "name": "Linen Table Set",
+    "category": "Tabletop",
+    "price": 36,
+    "status": "available",
+    "color": "#596b48",
+    "accent": "#f2efe7",
+    "image": "/assets/linen-table-set.jpg",
+    "description": "A relaxed linen set that brings texture to the table and softens with every wash.",
+    "details": ["Set of four", "Machine washable", "Naturally textured"]
+  }
+]

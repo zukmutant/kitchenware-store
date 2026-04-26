@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lazutkin's Admin</title>
+    <link rel="stylesheet" href="/admin/admin.css">
+  </head>
+  <body>
+    <main class="admin-shell">
+      <section class="login-panel" id="loginPanel">
+        <div>
+          <p class="kicker">Admin connection</p>
+          <h1>Lazutkin's Admin</h1>
+          <p class="muted">Use the development admin password to view and manage store orders.</p>
+        </div>
+        <form id="loginForm">
+          <label>
+            <span>Password</span>
+            <input type="password" id="adminPassword" autocomplete="current-password" placeholder="admin123">
+          </label>
+          <button type="submit">Connect</button>
+          <p class="form-message" id="loginMessage"></p>
+        </form>
+      </section>
+
+      <section class="admin-panel" id="adminPanel" hidden>
+        <header class="admin-header">
+          <div>
+            <p class="kicker">Orders</p>
+            <h1>Admin dashboard</h1>
+          </div>
+          <div class="admin-actions">
+            <button class="ghost-button" id="refreshOrders" type="button">Refresh orders</button>
+            <button class="ghost-button" id="refreshProducts" type="button">Refresh products</button>
+          </div>
+        </header>
+
+        <div class="admin-grid">
+          <section class="orders-list" id="ordersList" aria-label="Orders"></section>
+          <section class="order-detail" id="orderDetail" aria-label="Order detail">
+            <div class="empty-state">
+              <strong>Select an order</strong>
+              <p>Order details, status controls, and customer email tools will appear here.</p>
+            </div>
+          </section>
+        </div>
+
+        <section class="products-admin">
+          <div class="products-head">
+            <div>
+              <p class="kicker">Catalog</p>
+              <h2>Product cards</h2>
+            </div>
+            <button class="ghost-button" id="newProduct" type="button">New product</button>
+          </div>
+          <div class="products-grid">
+            <section class="products-list" id="productsList" aria-label="Products"></section>
+            <section class="product-editor" id="productEditor" aria-label="Product editor"></section>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/admin/admin.js"></script>
+  </body>
+</html>
